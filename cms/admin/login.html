@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Login — Portfolio CMS</title>
+    <link rel="icon" href="/assets/developer-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        :root {
+            --bg: #1a1b26; --bg1: #1f2234; --bg2: #252737; --bg3: #2e3148; --border: #353850;
+            --text: #c0caf5; --text2: #787b9e; --accent: #7aa2f7; --accent2: #bb9af7;
+            --green: #9ece6a; --red: #f7768e; --yellow: #e0af68; --radius: 10px;
+        }
+        html, body { height: 100%; margin: 0; }
+        body {
+            font-family: 'JetBrains Mono', monospace; background: var(--bg); color: var(--text);
+            display: flex; align-items: center; justify-content: center; padding: 20px;
+            background-image: radial-gradient(circle at 20% 10%, #7aa2f714, transparent 45%), radial-gradient(circle at 80% 90%, #bb9af714, transparent 45%);
+        }
+        .card {
+            width: 100%; max-width: 400px; background: var(--bg1); border: 1px solid var(--border);
+            border-radius: var(--radius); padding: 28px 28px 24px; box-shadow: 0 10px 40px #0008;
+        }
+        .brand { font-size: 1.15rem; font-weight: 700; color: var(--accent); margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+        .brand .prompt { color: var(--text2); font-weight: 400; }
+        .sub { font-size: .78rem; color: var(--text2); margin: 0 0 22px; }
+        label { display: block; font-size: .72rem; color: var(--text2); margin: 0 0 6px; letter-spacing: .03em; }
+        .field { margin-bottom: 16px; }
+        .input-wrap { position: relative; }
+        input {
+            width: 100%; background: var(--bg2); border: 1px solid var(--border); border-radius: 6px;
+            color: var(--text); font-family: inherit; font-size: .85rem; padding: 10px 12px; outline: none;
+            transition: border-color .15s;
+        }
+        input:focus { border-color: var(--accent); }
+        .toggle-pass {
+            position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+            background: none; border: none; color: var(--text2); cursor: pointer; padding: 6px 8px;
+        }
+        .toggle-pass:hover { color: var(--accent); }
+        button[type=submit] {
+            width: 100%; padding: 10px 12px; border-radius: 6px; border: 1px solid var(--accent);
+            background: var(--accent); color: var(--bg); font-family: inherit; font-weight: 700; font-size: .85rem;
+            cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
+            transition: filter .15s;
+        }
+        button[type=submit]:hover:not(:disabled) { filter: brightness(1.1); }
+        button[type=submit]:disabled { opacity: .5; cursor: not-allowed; }
+        .msg {
+            display: none; align-items: flex-start; gap: 8px; font-size: .78rem; line-height: 1.5;
+            padding: 10px 12px; border-radius: 6px; margin-bottom: 16px; border: 1px solid transparent;
+        }
+        .msg.show { display: flex; }
+        .msg.error { color: var(--red); background: #f7768e14; border-color: #f7768e55; }
+        .msg.warn { color: var(--yellow); background: #e0af6814; border-color: #e0af6855; }
+        .foot { margin-top: 18px; text-align: center; font-size: .72rem; color: var(--text2); }
+        .foot a { color: var(--accent); text-decoration: none; }
+        .foot a:hover { text-decoration: underline; }
+        .hint { margin-top: 14px; font-size: .7rem; color: var(--text2); text-align: center; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <div class="brand"><span class="prompt">~/</span>cms login</div>
+        <p class="sub">Sign in to edit your portfolio content.</p>
+
+        <div class="msg error" id="msg" role="alert"></div>
+
+        <form id="login-form" autocomplete="on" novalidate>
+            <div class="field">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" autocomplete="username" required autofocus spellcheck="false">
+            </div>
+            <div class="field">
+                <label for="password">Password</label>
+                <div class="input-wrap">
+                    <input type="password" id="password" name="password" autocomplete="current-password" required>
+                    <button type="button" class="toggle-pass" id="toggle-pass" aria-label="Show password" title="Show password">
+                        <i class="fas fa-eye" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+            <button type="submit" id="submit-btn"><i class="fas fa-right-to-bracket" aria-hidden="true"></i><span>Sign in</span></button>
+        </form>
+
+        <p class="hint" id="lock-hint" hidden></p>
+        <p class="foot"><a href="/">← Back to site</a></p>
+    </main>
+
+    <script>
+        (() => {
+            'use strict';
+            const form = document.getElementById('login-form');
+            const user = document.getElementById('username');
+            const pass = document.getElementById('password');
+            const msg = document.getElementById('msg');
+            const btn = document.getElementById('submit-btn');
+            const lockHint = document.getElementById('lock-hint');
+            const toggle = document.getElementById('toggle-pass');
+            let lockTimer = null;
+
+            function showError(text, kind = 'error') {
+                msg.className = `msg ${kind} show`;
+                msg.innerHTML = '';
+                const icon = document.createElement('i');
+                icon.className = `fas ${kind === 'warn' ? 'fa-triangle-exclamation' : 'fa-circle-exclamation'}`;
+                icon.setAttribute('aria-hidden', 'true');
+                const span = document.createElement('span');
+                span.textContent = text;
+                msg.append(icon, span);
+            }
+
+            function clearError() {
+                msg.className = 'msg error';
+                msg.textContent = '';
+            }
+
+            function safeNext() {
+                const next = new URLSearchParams(window.location.search).get('next') || '';
+                return /^\/(?!\/)[\w\-./?=&%]*$/.test(next) && !next.startsWith('/login') ? next : '/admin/';
+            }
+
+            function startLock(seconds) {
+                let remaining = Math.max(1, Math.ceil(seconds));
+                btn.disabled = true;
+                user.disabled = true;
+                pass.disabled = true;
+                clearInterval(lockTimer);
+                const tick = () => {
+                    if (remaining <= 0) {
+                        clearInterval(lockTimer);
+                        btn.disabled = false;
+                        user.disabled = false;
+                        pass.disabled = false;
+                        lockHint.hidden = true;
+                        clearError();
+                        return;
+                    }
+                    lockHint.hidden = false;
+                    lockHint.textContent = `Too many attempts. Try again in ${remaining}s.`;
+                    remaining -= 1;
+                };
+                tick();
+                lockTimer = setInterval(tick, 1000);
+            }
+
+            toggle.addEventListener('click', () => {
+                const show = pass.type === 'password';
+                pass.type = show ? 'text' : 'password';
+                toggle.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+                toggle.querySelector('i').className = `fas ${show ? 'fa-eye-slash' : 'fa-eye'}`;
+                pass.focus();
+            });
+
+            form.addEventListener('submit', async (event) => {
+                event.preventDefault();
+                clearError();
+                const username = user.value.trim();
+                const password = pass.value;
+                if (!username || !password) {
+                    showError('Username and password are required.');
+                    return;
+                }
+                btn.disabled = true;
+                try {
+                    const res = await fetch('/api/login', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'X-CMS-Request': '1' },
+                        body: JSON.stringify({ username, password })
+                    });
+                    const data = await res.json().catch(() => ({}));
+                    if (res.ok) {
+                        window.location.href = safeNext();
+                        return;
+                    }
+                    if (res.status === 429) {
+                        showError(data.error || 'Too many login attempts.', 'warn');
+                        startLock(data.retryAfter || 60);
+                        return;
+                    }
+                    if (res.status === 400) {
+                        showError(data.error || 'Login is not configured on the server.', 'warn');
+                        btn.disabled = false;
+                        return;
+                    }
+                    const left = typeof data.attemptsLeft === 'number' ? ` ${data.attemptsLeft} attempt${data.attemptsLeft === 1 ? '' : 's'} left.` : '';
+                    showError((data.error || 'Invalid username or password.') + left);
+                    if (data.attemptsLeft === 0) {
+                        startLock(15 * 60);
+                        return;
+                    }
+                    btn.disabled = false;
+                    pass.value = '';
+                    pass.focus();
+                } catch (e) {
+                    showError('Could not reach the server. Is the CMS running?');
+                    btn.disabled = false;
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

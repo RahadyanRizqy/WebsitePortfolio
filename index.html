@@ -1,628 +1,632 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rahadyan Rizqy — Website</title>
-    <link rel="shortcut icon" type="image/png" href="assets/developer-logo.png">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Rahadyan Rizqy – Backend &amp; DevOps Engineer</title>
+    <meta name="description" content="Portfolio of Rahadyan Rizqy Addhoyfurrakhman ? Backend &amp; DevOps engineer building scalable backend systems, cloud infrastructure, and automated deployment pipelines.">
+    <meta name="author" content="Rahadyan Rizqy Addhoyfurrakhman">
+    <meta name="theme-color" content="#1a1b26">
+    <link rel="canonical" href="https://rahadyan.qzz.io/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rahadyan Rizqy – Backend &amp; DevOps Engineer">
+    <meta property="og:description" content="Backend &amp; DevOps engineer building scalable backend systems, cloud infrastructure, and automated deployment pipelines.">
+    <meta property="og:url" content="https://rahadyan.qzz.io/">
+    <meta property="og:image" content="https://rahadyan.qzz.io/assets/rahadyanrizqy-profile-pic.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rahadyan Rizqy – Backend &amp; DevOps Engineer">
+    <meta name="twitter:description" content="Backend &amp; DevOps engineer building scalable backend systems, cloud infrastructure, and automated deployment pipelines.">
+    <meta name="twitter:image" content="https://rahadyan.qzz.io/assets/rahadyanrizqy-profile-pic.png">
+
+    <link rel="icon" href="assets/developer-logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/72de65cb10.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('portfolio-theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.dataset.theme = saved;
+                }
+            } catch (e) { /* storage unavailable */ }
+            document.documentElement.classList.add('js');
+        })();
+    </script>
 </head>
-<body>
+<body data-title-marquee="Rahadyan Rizqy Personal Website">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="scroll-progress" aria-hidden="true">
+        <span id="scroll-progress-bar"></span>
+    </div>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Primary">
         <div class="nav-container">
-            <div class="nav-logo">
-                <span>Portfolio</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
+            <a href="#home" class="nav-logo" aria-label="Rahadyan Rizqy – home">
+                <span class="logo-prompt">~/</span><span class="logo-name gradient-text">rahadyan</span>
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active" aria-current="location">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
+
+            <div class="nav-actions">
+                <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Switch to light theme">
+                    <i class="fas fa-sun theme-icon-sun" aria-hidden="true"></i>
+                    <i class="fas fa-moon theme-icon-moon" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-controls="nav-menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="gradient-text">Backend & DevOps</span><br>
-                        Engineer
-                    </h1>
-                    <p class="hero-description">
-                        Passionate about building scalable backend systems, cloud infrastructure, 
-                        and automating deployment pipelines. Experienced in PHP, Python, JavaScript, Go, and Cloud platforms.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Projects</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+    <main id="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" aria-hidden="true"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-text" data-reveal>
+                        <p class="hero-eyebrow"><span class="prompt" aria-hidden="true">$</span> whoami</p>
+                        <h1 class="hero-title">
+                            <span class="gradient-text">Backend &amp; DevOps</span><br>Engineer
+                        </h1>
+                        <p class="hero-typed" aria-hidden="true">
+                            <span class="typed-prefix">&gt;</span>
+                            <span id="typed-text" data-phrases="[&quot;building scalable backend systems&quot;,&quot;automating cloud infrastructure&quot;,&quot;crafting deployment pipelines&quot;,&quot;tinkering in a self-hosted homelab&quot;]">building scalable backend systems</span><span class="typed-cursor"></span>
+                        </p>
+                        <p class="hero-description">
+                            Passionate about building scalable backend systems, cloud infrastructure, and automating deployment pipelines. Experienced in PHP, Python, JavaScript, Go, and Cloud platforms.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">
+                                View Projects <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                        </div>
+                        <ul class="hero-socials" aria-label="Social links">
+                            <li>
+                                <a href="https://github.com/RahadyanRizqy" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/in/rahadyanrizqy/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:work@rahadyan.qzz.io" aria-label="Send email" title="Email">
+                                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="hero-visual" data-reveal>
+                        <div class="hero-avatar">
+                            <span class="orbit orbit-1" aria-hidden="true"></span>
+                            <span class="orbit orbit-2" aria-hidden="true"></span>
+                            <div class="avatar-frame">
+                                <img src="assets/rahadyanrizqy-profile-pic.png" alt="Portrait of Rahadyan Rizqy Addhoyfurrakhman" width="320" height="320" fetchpriority="high">
+                            </div>
+                            <span class="float-badge float-badge-1" aria-hidden="true"><img src="assets/icons/golang-logo.svg" alt="" width="24" height="24"></span>
+                            <span class="float-badge float-badge-2" aria-hidden="true"><img src="assets/icons/docker-logo.svg" alt="" width="24" height="24"></span>
+                            <span class="float-badge float-badge-3" aria-hidden="true"><img src="assets/icons/python-logo.svg" alt="" width="24" height="24"></span>
+                            <span class="float-badge float-badge-4" aria-hidden="true"><img src="assets/icons/cloudflare-logo.svg" alt="" width="24" height="24"></span>
+                        </div>
+                        <h2 class="hero-name">Rahadyan Rizqy Addhoyfurrakhman</h2>
+                        <p class="hero-role-tag">Backend · DevOps · Cloud</p>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-user-circle"></i>
-                        <img src="assets/rahadyanrizqy-profile-pic.png" alt="My photo">
-                        <p>Add your photo here</p>
+
+                <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+                    <span class="scroll-cue-text">scroll</span>
+                    <span class="scroll-cue-line" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <header class="section-header" data-reveal>
+                    <span class="section-eyebrow">01 // whoami</span>
+                    <h2 class="section-title">About Me</h2>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-text" data-reveal>
+                        <p>
+                            I'm an enthusiastic Backend, DevOps, and Cloud explorer with a passion for building scalable systems and automating infrastructure. As an IT enthusiast and hobbyist, I'm naturally curious and always exploring new tools, stacks, and ideas in the DevOps world. I even run my own server with Proxmox just for fun.
+                        </p>
+                        <p>
+                            Learning something new and experimenting with tech is what keeps me excited. Beyond DevOps, I also enjoy reverse engineering, web scraping, and web automation, tinkering under the hood and finding creative ways to solve problems. I see myself as a lifelong learner, always looking for opportunities to improve, grow, and sharpen my skills through hands-on projects.
+                        </p>
+                        <div class="about-tags" aria-label="Interests">
+                            <span class="pill"><i class="fas fa-server" aria-hidden="true"></i> Homelab &amp; Self-hosting</span>
+                            <span class="pill"><i class="fas fa-code-branch" aria-hidden="true"></i> Reverse Engineering</span>
+                            <span class="pill"><i class="fas fa-robot" aria-hidden="true"></i> Web Scraping &amp; Automation</span>
+                            <span class="pill"><i class="fas fa-seedling" aria-hidden="true"></i> Lifelong Learning</span>
+                        </div>
                     </div>
-                    <div>
-                        <h3 class="hero-name">Rahadyan Rizqy Addhoyfurrakhman</h3>
-                    </div>
+
+                    <aside class="about-side">
+                        <div class="about-stats">
+                            <div class="stat" data-reveal data-count="3" data-suffix="+">
+                                <h3><span class="stat-value">3+</span></h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat" data-reveal data-count="10" data-suffix="+">
+                                <h3><span class="stat-value">10+</span></h3>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="stat" data-reveal data-count="3" data-suffix="">
+                                <h3><span class="stat-value">3</span></h3>
+                                <p>Main Cloud Platforms</p>
+                            </div>
+                        </div>
+
+                        <div class="terminal-card" data-reveal aria-label="Current focus">
+                            <div class="terminal-bar" aria-hidden="true">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                                <span class="terminal-title">~/current-focus</span>
+                            </div>
+                            <pre class="terminal-body"><code><span class="t-prompt">$</span> cat focus.txt
+        <span class="t-out">-&gt; scalable backend systems</span>
+        <span class="t-out">-&gt; cloud &amp; self-hosted infrastructure</span>
+        <span class="t-out">-&gt; web scraping &amp; automation</span>
+        <span class="t-prompt">$</span> <span class="terminal-cursor" aria-hidden="true"></span></code></pre>
+                        </div>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm an enthusiastic Backend, DevOps, and Cloud explorer with a passion for building scalable systems 
-                        and automating infrastructure. As an IT enthusiast and hobbyist, I'm naturally curious and always exploring 
-                        new tools, stacks, and ideas in the DevOps world — I even run my own server with Proxmox just for fun. 
-                    </p>
-                    <p>
-                        Learning something new and experimenting with tech is what keeps me excited. Beyond DevOps, I also enjoy 
-                        reverse engineering, web scraping, and web automation — tinkering under the hood and finding creative ways 
-                        to solve problems. I see myself as a lifelong learner, always looking for opportunities to improve, grow, 
-                        and sharpen my skills through hands-on projects.
-                    </p>
-                    
-                    <div class="about-stats">
-                        <div class="stat">
-                            <h3>3+</h3>
-                            <p>Years Experience</p>
-                        </div>
-                        <div class="stat">
-                            <h3>10+</h3>
-                            <p>Projects Completed</p>
-                        </div>
-                        <div class="stat">
-                            <h3>3</h3>
-                            <p>Main Cloud Platforms</p>
-                        </div>
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <header class="section-header" data-reveal>
+                    <span class="section-eyebrow">02 // stack</span>
+                    <h2 class="section-title">Tech Stack</h2>
+                    <p class="section-subtitle">Tools and technologies I use to build, ship, and self-host things.</p>
+                </header>
+
+                <div class="skills-toolbar" data-reveal>
+                    <div class="filter-chips" id="skill-filters" role="group" aria-label="Filter tech stack by category">
+                        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="chip" data-filter="languages" aria-pressed="false">Languages</button>
+                        <button type="button" class="chip" data-filter="web" aria-pressed="false">Web &amp; Backend</button>
+                        <button type="button" class="chip" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+                        <button type="button" class="chip" data-filter="infra" aria-pressed="false">Infra &amp; Monitoring</button>
+                        <button type="button" class="chip" data-filter="tools" aria-pressed="false">Data &amp; Tools</button>
+                    </div>
+                    <div class="skills-search">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <label class="sr-only" for="skill-search">Search tech stack</label>
+                        <input type="search" id="skill-search" placeholder="Search tech..." autocomplete="off" spellcheck="false">
                     </div>
                 </div>
+
+                <p class="filter-count" id="skills-count" aria-live="polite">Showing 47 of 47 technologies</p>
+
+                <div class="skill-grid" id="skill-grid">
+                    <a href="https://www.php.net/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="PHP" data-tip="PHP" aria-label="PHP">
+                        <img src="assets/icons/php-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://laravel.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="Laravel" data-tip="Laravel" aria-label="Laravel">
+                        <img src="assets/icons/laravel-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://htmx.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="HTMX" data-tip="HTMX" aria-label="HTMX">
+                        <img src="assets/icons/htmx-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="JavaScript JS" data-tip="JavaScript" aria-label="JavaScript">
+                        <img src="assets/icons/javascript-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://nodejs.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="Node.js NodeJS" data-tip="Node.js" aria-label="Node.js">
+                        <img src="assets/icons/nodejs-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.npmjs.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="npm NPM" data-tip="npm" aria-label="npm">
+                        <img src="assets/icons/npm-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://expressjs.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="ExpressJS Express" data-tip="ExpressJS" aria-label="ExpressJS">
+                        <img src="assets/icons/expressjs-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://discord.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Discord" data-tip="Discord" aria-label="Discord">
+                        <img src="assets/icons/discord-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://discord.js.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="discord.js Discord.js" data-tip="discord.js" aria-label="discord.js">
+                        <img src="assets/icons/discordjs-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://discord.com/developers/docs/intro" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Discord Bot" data-tip="Discord Bot" aria-label="Discord Bot">
+                        <img src="assets/icons/discordbot-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://playwright.dev/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Playwright" data-tip="Playwright" aria-label="Playwright">
+                        <img src="assets/icons/playwright-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="Python" data-tip="Python" aria-label="Python">
+                        <img src="assets/icons/python-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="FastAPI" data-tip="FastAPI" aria-label="FastAPI">
+                        <img src="assets/icons/fastapi-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://python-telegram-bot.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="web" data-name="Python Telegram Bot" data-tip="Python Telegram Bot" aria-label="Python Telegram Bot">
+                        <img src="assets/icons/python-telegram-bot-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://go.dev/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="Go Golang" data-tip="Go" aria-label="Go">
+                        <img src="assets/icons/golang-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.rust-lang.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="Rust" data-tip="Rust" aria-label="Rust">
+                        <img src="assets/icons/rust-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="languages" data-name="Shell Script Bash" data-tip="Shell Script" aria-label="Shell Script">
+                        <img src="assets/icons/shellscript-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="AWS Amazon Web Services" data-tip="AWS" aria-label="AWS">
+                        <img src="assets/icons/aws-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://cloud.google.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Google Cloud Platform GCP" data-tip="Google Cloud" aria-label="Google Cloud Platform">
+                        <img src="assets/icons/gcp-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Azure Microsoft" data-tip="Azure" aria-label="Azure">
+                        <img src="assets/icons/azure-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.terraform.io/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Terraform" data-tip="Terraform" aria-label="Terraform">
+                        <img src="assets/icons/terraform-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.cloudflare.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Cloudflare" data-tip="Cloudflare" aria-label="Cloudflare">
+                        <img src="assets/icons/cloudflare-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Cloudflare Workers Worker" data-tip="Cloudflare Workers" aria-label="Cloudflare Workers">
+                        <img src="assets/icons/cloudflare-worker-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.netlify.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Netlify" data-tip="Netlify" aria-label="Netlify">
+                        <img src="assets/icons/netlify-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Vercel" data-tip="Vercel" aria-label="Vercel">
+                        <img src="assets/icons/vercel-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.nginx.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Nginx" data-tip="Nginx" aria-label="Nginx">
+                        <img src="assets/icons/nginx-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.haproxy.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="HAProxy" data-tip="HAProxy" aria-label="HAProxy">
+                        <img src="assets/icons/haproxy-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Windows Server" data-tip="Windows Server" aria-label="Windows Server">
+                        <img src="assets/icons/windows-server-logo-thumb.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.linux.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Linux" data-tip="Linux" aria-label="Linux">
+                        <img src="assets/icons/linux-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.proxmox.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Proxmox VE" data-tip="Proxmox VE" aria-label="Proxmox VE">
+                        <img src="assets/icons/proxmox-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Docker" data-tip="Docker" aria-label="Docker">
+                        <img src="assets/icons/docker-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://kubernetes.io/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Kubernetes K8s" data-tip="Kubernetes" aria-label="Kubernetes">
+                        <img src="assets/icons/kubernetes-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.ansible.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="cloud" data-name="Ansible" data-tip="Ansible" aria-label="Ansible">
+                        <img src="assets/icons/ansible-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://grafana.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Grafana" data-tip="Grafana" aria-label="Grafana">
+                        <img src="assets/icons/grafana-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://prometheus.io/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="Prometheus" data-tip="Prometheus" aria-label="Prometheus">
+                        <img src="assets/icons/prometheus-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="MySQL" data-tip="MySQL" aria-label="MySQL">
+                        <img src="assets/icons/mysql-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.postgresql.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="PostgreSQL Postgres" data-tip="PostgreSQL" aria-label="PostgreSQL">
+                        <img src="assets/icons/postgresql-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.sqlite.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="SQLite" data-tip="SQLite" aria-label="SQLite">
+                        <img src="assets/icons/sqlite-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://firebase.google.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Firebase" data-tip="Firebase" aria-label="Firebase">
+                        <img src="assets/icons/firebase-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://planetscale.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="PlanetScale" data-tip="PlanetScale" aria-label="PlanetScale">
+                        <img src="assets/icons/planetscale-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.json.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="JSON" data-tip="JSON" aria-label="JSON">
+                        <img src="assets/icons/json-logo-thumb.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://redis.io/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Redis" data-tip="Redis" aria-label="Redis">
+                        <img src="assets/icons/redis-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://www.postman.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="Postman" data-tip="Postman" aria-label="Postman">
+                        <img src="assets/icons/postman-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="GitHub Git" data-tip="GitHub" aria-label="GitHub">
+                        <img src="assets/icons/github-logo.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://n8n.io/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="tools" data-name="n8n" data-tip="n8n" aria-label="n8n">
+                        <img src="assets/icons/n8n-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://mikrotik.com/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="MikroTik Mikrotik" data-tip="MikroTik" aria-label="MikroTik">
+                        <img src="assets/icons/mikrotik-logo.jpg" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                    <a href="https://openwrt.org/" target="_blank" rel="noopener noreferrer" class="skill-icon" data-category="infra" data-name="OpenWrt OpenWRT" data-tip="OpenWrt" aria-label="OpenWrt">
+                        <img src="assets/icons/openwrt-logo.png" alt="" width="48" height="48" loading="lazy" decoding="async">
+                    </a>
+                </div>
+
+                <p class="skills-empty" id="skills-empty" hidden>
+                    No technologies match your search.
+                    <button type="button" class="text-btn" id="skill-reset">Reset filters</button>
+                </p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="tech-stack-container">
-            <h2 class="section-title">Tech Stack</h2>
-            <div class="tech-stack-group">
-                <div class="skill-items">
-                    <a href="https://www.php.net/" target="_blank" class="skill-icon" title="PHP">
-                        <img src="assets/icons/php-logo.svg" alt="PHP" width="50" height="50">
-                    </a>
-                    <a href="https://laravel.com/" target="_blank" class="skill-icon" title="Laravel">
-                        <img src="assets/icons/laravel-logo.svg" alt="Laravel" width="50" height="50">
-                    </a>
-                    <a href="https://htmx.org/" target="_blank" class="skill-icon" title="HTMX">
-                        <img src="assets/icons/htmx-logo.svg" alt="HTMX" width="50" height="50">
-                    </a>
-                    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" class="skill-icon" title="JavaScript">
-                        <img src="assets/icons/javascript-logo.svg" alt="JavaScript" width="50" height="50">
-                    </a>
-                    <a href="https://nodejs.org/" target="_blank" class="skill-icon" title="Node.js">
-                        <img src="assets/icons/nodejs-logo.svg" alt="Node.js" width="50" height="50">
-                    </a>
-                    <a href="https://npmjs.com/" target="_blank" class="skill-icon skill-icon-rounded" title="NPM">
-                        <img src="assets/icons/npm-logo.svg" alt="npm" width="50" height="50">
-                    </a>
-                    <a href="https://expressjs.com/" target="_blank" class="skill-icon" title="ExpressJS">
-                        <img src="assets/icons/expressjs-logo.svg" alt="ExpressJS" width="50" height="50">
-                    </a>
-                    <a href="https://discord.com/" target="_blank" class="skill-icon" title="Discord">
-                        <img src="assets/icons/discord-logo.svg" alt="Discord" width="50" height="50">
-                    </a>
-                    <a href="https://discord.js.org/" target="_blank" class="skill-icon" title="Discord.js">
-                        <img src="assets/icons/discordjs-logo.svg" alt="Discord.js" width="50" height="50">
-                    </a>
-                    <a href="https://discordbot.com/" target="_blank" class="skill-icon" title="DiscordBot">
-                        <img src="assets/icons/discordbot-logo.svg" alt="DiscordBot" width="50" height="50">
-                    </a>
-                    <a href="https://playwright.dev/" target="_blank" class="skill-icon skill-icon-rounded" title="Playwright">
-                        <img src="assets/icons/playwright-logo.png" alt="Playwright" width="50" height="50">
-                    </a>
-                    <a href="https://www.python.org/" target="_blank" class="skill-icon" title="Python">
-                        <img src="assets/icons/python-logo.svg" alt="Python" width="50" height="50">
-                    </a>
-                    <a href="https://fastapi.tiangolo.com/" target="_blank" class="skill-icon skill-icon-rounded" title="FastAPI">
-                        <img src="assets/icons/fastapi-logo.svg" alt="FastAPI" width="50" height="50">
-                    </a>
-                    <a href="https://python-telegram-bot.org/" target="_blank" class="skill-icon skill-icon-rounded" title="Python-Telegram-Bot">
-                        <img src="assets/icons/python-telegram-bot-logo.png" alt="Python-Telegram-Bot" width="50" height="50">
-                    </a>
-                    <a href="https://golang.org/" target="_blank" class="skill-icon" title="Go">
-                        <img src="assets/icons/golang-logo.svg" alt="Go" width="50" height="50">
-                    </a>
-                    <a href="https://www.rust-lang.org/" target="_blank" class="skill-icon" title="Rust">
-                        <img src="assets/icons/rust-logo.svg" alt="Rust" width="50" height="50">
-                    </a>
-                    <a href="https://www.gnu.org/software/bash/" target="_blank" class="skill-icon" title="Shell Script">
-                        <img src="assets/icons/shellscript-logo.svg" alt="Shell Script" width="50" height="50">
-                    </a>
-                    <a href="https://aws.amazon.com/" target="_blank" class="skill-icon" title="AWS">
-                        <img src="assets/icons/aws-logo.svg" alt="AWS" width="50" height="50">
-                    </a>
-                    <a href="https://cloud.google.com/" target="_blank" class="skill-icon" title="Google Cloud Platform">
-                        <img src="assets/icons/gcp-logo.svg" alt="Google Cloud Platform" width="50" height="50">
-                    </a>
-                    <a href="https://azure.microsoft.com/" target="_blank" class="skill-icon" title="Azure">
-                        <img src="assets/icons/azure-logo.svg" alt="Azure" width="50" height="50">
-                    </a>
-                    <a href="https://www.terraform.io/" target="_blank" class="skill-icon" title="Terraform">
-                        <img src="assets/icons/terraform-logo.svg" alt="Terraform" width="50" height="50">
-                    </a>
-                    <a href="https://www.cloudflare.com/" target="_blank" class="skill-icon" title="Cloudflare">
-                        <img src="assets/icons/cloudflare-logo.svg" alt="Cloudflare" width="50" height="50">
-                    </a>
-                    <a href="https://workers.cloudflare.com/" target="_blank" class="skill-icon" title="Cloudflare Worker">
-                        <img src="assets/icons/cloudflare-worker-logo.svg" alt="Cloudflare Worker" width="50" height="50">
-                    </a>
-                    <a href="https://www.netlify.com/" target="_blank" class="skill-icon" title="Netlify">
-                        <img src="assets/icons/netlify-logo.svg" alt="Netlify" width="50" height="50">
-                    </a>
-                    <a href="https://vercel.com/" target="_blank" class="skill-icon" title="Vercel">
-                        <img src="assets/icons/vercel-logo.svg" alt="Vercel" width="50" height="50">
-                    </a>
-                    <a href="https://www.nginx.com/" target="_blank" class="skill-icon" title="Nginx">
-                        <img src="assets/icons/nginx-logo.svg" alt="Nginx" width="50" height="50">
-                    </a>
-                    <a href="https://www.haproxy.org/" target="_blank" class="skill-icon skill-icon-rounded" title="HAProxy">
-                        <img src="assets/icons/haproxy-logo.png" alt="HAProxy" width="50" height="50">
-                    </a>
-                    <a href="https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025" target="_blank" class="skill-icon skill-icon-rounded" title="Windows Server">
-                        <img src="assets/icons/windows-server-logo.png" alt="Windows Server" width="50" height="50">
-                    </a>
-                    <a href="https://www.linux.org/" target="_blank" class="skill-icon" title="Linux">
-                        <img src="assets/icons/linux-logo.svg" alt="Linux" width="50" height="50">
-                    </a>
-                    <a href="https://www.proxmox.com/" target="_blank" class="skill-icon skill-icon-rounded" title="Proxmox VE">
-                        <img src="assets/icons/proxmox-logo.png" alt="Proxmox VE" width="50" height="50">
-                    </a>
-                    <a href="https://www.docker.com/" target="_blank" class="skill-icon" title="Docker">
-                        <img src="assets/icons/docker-logo.svg" alt="Docker" width="50" height="50">
-                    </a>
-                    <a href="https://kubernetes.io/" target="_blank" class="skill-icon" title="Kubernetes">
-                        <img src="assets/icons/kubernetes-logo.svg" alt="Kubernetes" width="50" height="50">
-                    </a>
-                    <a href="https://www.ansible.com/" target="_blank" class="skill-icon skill-icon-rounded" title="Ansible">
-                        <img src="assets/icons/ansible-logo.png" alt="Ansible" width="50" height="50">
-                    </a>
-                    <a href="https://grafana.com/" target="_blank" class="skill-icon" title="Grafana">
-                        <img src="assets/icons/grafana-logo.svg" alt="Grafana" width="50" height="50">
-                    </a>
-                    <a href="https://prometheus.io/" target="_blank" class="skill-icon" title="Prometheus">
-                        <img src="assets/icons/prometheus-logo.svg" alt="Prometheus" width="50" height="50">
-                    </a>
-                    <a href="https://www.mysql.com/" target="_blank" class="skill-icon" title="MySQL">
-                        <img src="assets/icons/mysql-logo.svg" alt="MySQL" width="50" height="50">
-                    </a>
-                    <a href="https://www.postgresql.org/" target="_blank" class="skill-icon" title="PostgreSQL">
-                        <img src="assets/icons/postgresql-logo.svg" alt="PostgreSQL" width="50" height="50">
-                    </a>
-                    <a href="https://www.sqlite.org/" target="_blank" class="skill-icon" title="SQLite">
-                        <img src="assets/icons/sqlite-logo.svg" alt="SQLite" width="50" height="50">
-                    </a>
-                    <a href="https://firebase.google.com/" target="_blank" class="skill-icon skill-icon-rounded" title="Firebase">
-                        <img src="assets/icons/firebase-logo.png" alt="Firebase" width="50" height="50">
-                    </a>
-                    <a href="https://planetscale.com/" target="_blank" class="skill-icon" title="Planetscale">
-                        <img src="assets/icons/planetscale-logo.svg" alt="Planetscale" width="50" height="50">
-                    </a>
-                    <a href="https://jsoneditoronline.org/" target="_blank" class="skill-icon skill-icon-rounded" title="JSON">
-                        <img src="assets/icons/json-logo.png" alt="JSON" width="50" height="50">
-                    </a>
-                    <a href="https://redis.io/" target="_blank" class="skill-icon" title="Redis">
-                        <img src="assets/icons/redis-logo.svg" alt="Redis" width="50" height="50">
-                    </a>
-                    
-                    <a href="https://www.postman.com/" target="_blank" class="skill-icon" title="Postman">
-                        <img src="assets/icons/postman-logo.svg" alt="Postman" width="50" height="50">
-                    </a>
-                    <a href="https://github.com/" target="_blank" class="skill-icon" title="GitHub">
-                        <img src="assets/icons/github-logo.svg" alt="GitHub" width="50" height="50">
-                    </a>
-                    <a href="https://n8n.io/" target="_blank" class="skill-icon skill-icon-rounded" title="n8n">
-                        <img src="assets/icons/n8n-logo.png" alt="n8n" width="50" height="50">
-                    </a>
-                    <a href="https://mikrotik.com/" target="_blank" class="skill-icon skill-icon-rounded" title="Mikrotik">
-                        <img src="assets/icons/mikrotik-logo.jpg" alt="Mikrotik" width="50" height="50">
-                    </a>
-                    <a href="https://openwrt.org/" target="_blank" class="skill-icon skill-icon-rounded" title="OpenWRT">
-                        <img src="assets/icons/openwrt-logo.png" alt="OpenWRT" width="50" height="50">
-                    </a>
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <header class="section-header" data-reveal>
+                    <span class="section-eyebrow">03 // projects</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Here are some of my recent projects from GitHub</p>
+                </header>
+
+                <div class="filter-chips project-filters" id="project-filters" role="group" aria-label="Filter projects by category" data-reveal>
+                    <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="chip" data-filter="web" aria-pressed="false">Web</button>
+                    <button type="button" class="chip" data-filter="backend" aria-pressed="false">Backend &amp; API</button>
+                    <button type="button" class="chip" data-filter="devops" aria-pressed="false">DevOps &amp; Cloud</button>
+                    <button type="button" class="chip" data-filter="automation" aria-pressed="false">Automation</button>
+                    <button type="button" class="chip" data-filter="desktop" aria-pressed="false">Desktop &amp; Game</button>
                 </div>
+
+                <p class="filter-count" id="projects-count" aria-live="polite">Showing 7 of 7 projects</p>
+
+                <div class="projects-grid" id="projects-grid">
+                    <article class="project-card" data-category="automation" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/projects/zipunzip.png" alt="ZipUnzip screenshot" width="900" height="600" loading="lazy" decoding="async">
+                            <span class="project-badge">Automation</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>ZipUnzip</h3>
+                            <p>A simple shell script to compress and extract <code>.gz</code> archives on Linux.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Shell Script</span>
+                                <span class="tech-tag">Linux</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/ZipUnzip" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="automation" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/projects/metascrapi.png" alt="MetaScrapi screenshot" width="796" height="496" loading="lazy" decoding="async">
+                            <span class="project-badge">Automation</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>MetaScrapi</h3>
+                            <p>Download content from Meta platforms, Instagram, Threads, and Facebook, powered by Playwright.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Playwright</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/MetaScrapi" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web" data-reveal>
+                        <div class="project-image project-image--placeholder" aria-hidden="true">
+                            <i class="fas fa-seedling"></i>
+                            <span class="project-badge">Web</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Agroinvity</h3>
+                            <p>An agriculture-themed Laravel web application built as part of the ADPL-PPL academic project.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/Agroinvity" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web" data-reveal>
+                        <div class="project-image project-image--placeholder" aria-hidden="true">
+                            <i class="fas fa-calendar-check"></i>
+                            <span class="project-badge">Web</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>UNEFF 2023</h3>
+                            <p>Event website built with Laravel, featuring news and sponsor pages, with a Dockerized deployment setup.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">Laravel</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/UNEFF2023" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="backend" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/projects/shawty-url.png" alt="Shawty URL screenshot" width="1200" height="800" loading="lazy" decoding="async">
+                            <span class="project-badge">Backend &amp; API</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Shawty URL</h3>
+                            <p>A simple URL shortener that you can deploy on Cloudflare Workers.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">Cloudflare Workers</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/ShawtyURL" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="devops" data-reveal>
+                        <div class="project-image project-image--placeholder" aria-hidden="true">
+                            <i class="fas fa-network-wired"></i>
+                            <span class="project-badge">DevOps &amp; Cloud</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>DynaLB-GO-HAPROXY</h3>
+                            <p>Dynamic load balancing experiment in Go, integrating HAProxy, the Proxmox VE API, and Grafana k6 for benchmarking.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Go</span>
+                                <span class="tech-tag">HAProxy</span>
+                                <span class="tech-tag">Proxmox VE API</span>
+                                <span class="tech-tag">Grafana k6</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/RALB-Go-HAProxy" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web" data-reveal>
+                        <div class="project-image">
+                            <img src="assets/projects/website-portfolio-thumb.jpg" alt="Website Portfolio screenshot" width="900" height="455" loading="lazy" decoding="async">
+                            <span class="project-badge">Web</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Website Portfolio</h3>
+                            <p>My personal portfolio, the site you're looking at, built with vanilla HTML, CSS, and JavaScript.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/RahadyanRizqy/WebsitePortfolio" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://rahadyan.qzz.io" class="project-link" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="projects-empty" id="projects-empty" hidden>No projects in this category yet.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Here are some of my recent projects from GitHub</p>
-            
-            <div class="projects-grid">
-                <!-- Project placeholders - you can add your actual projects here -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/berburu-mora.png" alt="Berburu Mora" style="width: 100%; height: 100%; object-fit: fill;">
-                    </div>
-                    <div class="project-content">
-                        <h3>Berburu Mora</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">TKInter</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/BerburuMora" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <header class="section-header" data-reveal>
+                    <span class="section-eyebrow">04 // contact</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's discuss your next project or collaboration opportunity</p>
+                </header>
 
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/zipunzip.png" alt="ZipUnzip" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>ZipUnzip</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Shell Script</span>
-                            <span class="tech-tag">Linux</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/ZipUnzip" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/metascrapi.png" alt="MetaScrapi" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>MetaScrapi</h3>
-                        <p>Instagram, Threads, Facebook content downloader</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">Playwright</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Agroinvity</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">PHP</span>
-                            <span class="tech-tag">Laravel</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>UNEFF 2023</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">PHP</span>
-                            <span class="tech-tag">Laravel</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/shawty-url.png" alt="Shawty URL" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>Shawty URL</h3>
-                        <p>🔗 Simple URL Shortener that you can deploy on Cloudflare Worker</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">Cloudflare Worker</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/ShawtyURL.git" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/disbot-tube.png" alt="DisbotTube" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>DisbotTube</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Node.js</span>
-                            <span class="tech-tag">JSON</span>
-                            <span class="tech-tag">SQLite</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div> -->
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>DynaLB-GO-HAPROXY</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Go</span>
-                            <span class="tech-tag">Haproxy</span>
-                            <span class="tech-tag">Proxmox VE API</span>
-                            <span class="tech-tag">Grafana K6</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/gawa-js.png" alt="GAWA.JS" style="width: 90%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>GAWA.JS</h3>
-                        <p>💫 Reverse-engineered JavaScript API for Google Gemini web app (direct translation from <a href="https://github.com/HanaokaYuzu/Gemini-API" class="github-link">HanaokaYuzu/Gemini-API</a>)</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Node.js</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/GAWA.JS.git" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://www.npmjs.com/package/gawa.js" class="project-link">
-                                <i class="fab fa-npm"></i> NPM Package
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/gawrestpy.png" alt="Gemini AI Wrapper REST API" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>Gemini AI Wrapper REST API</h3>
-                        <p>💫 Reverse-engineered Python REST API using FastAPI for Google Gemini web app (based on HanaokaYuzu/Gemini-API)</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">FastAPI</span>
-                            <span class="tech-tag">Uvicorn</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/gawrestapi.git" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://gaw.raden.qzz.io" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/website-portfolio.png" alt="Website Portfolio" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>Website Portfolio</h3>
-                        <p>My personal website portfolio</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/RahadyanRizqy/WebsitePortfolio.git" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/projects/isable-cli.png" alt="isable-cli" style="width: 100%; height: 100%; object-fit: cover;">
-                    </div>
-                    <div class="project-content">
-                        <h3>isable-cli (soon)</h3>
-                        <p>She is able! Instant serviceable web app deployment CLI tool for Proxmox LXC and VM</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Rust</span>
-                            <span class="tech-tag">Proxmox</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div> -->
-                <!-- <div class="project-card">
-                    <div class="project-image">
-                        <i class="fab fa-github"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Yoniki.Farm (soon)</h3>
-                        <p>To do...</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">PHP</span>
-                            <span class="tech-tag">AWS</span>
-                            <span class="tech-tag">MySQL</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="#" class="project-link">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div> -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="section-subtitle">Let's discuss your next project or collaboration opportunity</p>
-            
-            <div class="contact-content-v2">
-                <div class="contact-info-v2">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
+                <div class="contact-grid">
+                    <div class="contact-item" data-reveal>
+                        <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+                        <div class="contact-body">
                             <h3>Email</h3>
                             <p><a href="mailto:work@rahadyan.qzz.io">work@rahadyan.qzz.io</a></p>
                         </div>
+                        <button type="button" class="copy-btn" id="copy-email" data-email="work@rahadyan.qzz.io" aria-label="Copy email address" title="Copy email address">
+                            <i class="fas fa-copy" aria-hidden="true"></i>
+                        </button>
                     </div>
-                    <div class="contact-item">
-                        <i class="fab fa-linkedin"></i>
-                        <div>
+
+                    <a class="contact-item" href="https://www.linkedin.com/in/rahadyanrizqy/" target="_blank" rel="noopener noreferrer" data-reveal>
+                        <div class="contact-icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></div>
+                        <div class="contact-body">
                             <h3>LinkedIn</h3>
-                            <p><a href="https://www.linkedin.com/in/rahadyanrizqy/">linkedin.com/in/rahadyanrizqy</a></p>
+                            <p>linkedin.com/in/rahadyanrizqy</p>
                         </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fab fa-github"></i>
-                        <div>
+                        <i class="fas fa-arrow-up-right-from-square contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <a class="contact-item" href="https://github.com/RahadyanRizqy" target="_blank" rel="noopener noreferrer" data-reveal>
+                        <div class="contact-icon" aria-hidden="true"><i class="fab fa-github"></i></div>
+                        <div class="contact-body">
                             <h3>GitHub</h3>
-                            <p><a href="https://github.com/RahadyanRizqy">github.com/RahadyanRizqy</a></p>
+                            <p>github.com/RahadyanRizqy</p>
                         </div>
-                    </div>
+                        <i class="fas fa-arrow-up-right-from-square contact-arrow" aria-hidden="true"></i>
+                    </a>
                 </div>
-                
-                <!-- <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <div class="contact-cta" data-reveal>
+                    <div>
+                        <h3>Have an idea or an opportunity?</h3>
+                        <p>My inbox is always open, whether it's about backend systems, infrastructure, or just a good tech conversation.</p>
                     </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message (not work yet :v)</button>
-                </form> -->
+                    <a href="mailto:work@rahadyan.qzz.io" class="btn btn-primary">
+                        Say Hello <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    </a>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <!-- <p>&copy; 2025 Rahadyan Rizqy.</p>
-            <p> <span class="gradient-text">Codeium</span></p> -->
-            <p>© 2025 Rahadyan Rizqy | Hosted with 
-                <a href="https://pages.cloudflare.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit">
-                    Cloudflare Pages
-                </a>
+        <div class="container footer-inner">
+            <p>© <span id="year">2026</span> Rahadyan Rizqy | Hosted with
+            <a href="https://pages.cloudflare.com/" target="_blank" rel="noopener noreferrer">Cloudflare Pages</a>
             </p>
+            <p class="footer-sub">Built with vanilla HTML, CSS &amp; JavaScript</p>
         </div>
     </footer>
+
+    <button type="button" class="to-top" id="to-top" aria-label="Back to top" title="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
 
     <script src="script.js"></script>
 </body>

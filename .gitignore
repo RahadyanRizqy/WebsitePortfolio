@@ -1,5 +1,5 @@
 .zipignore
-README.md
 unused/
 .env
 .gitignore
+data/backups/

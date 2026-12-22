@@ -1,0 +1,11 @@
+{
+  "name": "website-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio site with a zero-dependency JSON-driven CMS.",
+  "scripts": {
+    "cms": "node cms/server.js",
+    "build": "node cms/build.js",
+    "check": "node cms/build.js --check"
+  }
+}

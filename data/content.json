@@ -1,0 +1,793 @@
+{
+  "site": {
+    "lang": "en",
+    "title": "Rahadyan Rizqy – Backend & DevOps Engineer",
+    "description": "Portfolio of Rahadyan Rizqy Addhoyfurrakhman ? Backend & DevOps engineer building scalable backend systems, cloud infrastructure, and automated deployment pipelines.",
+    "author": "Rahadyan Rizqy Addhoyfurrakhman",
+    "url": "https://rahadyan.qzz.io/",
+    "ogDescription": "Backend & DevOps engineer building scalable backend systems, cloud infrastructure, and automated deployment pipelines.",
+    "ogImage": "https://rahadyan.qzz.io/assets/rahadyanrizqy-profile-pic.png",
+    "themeColor": "#1a1b26",
+    "favicon": "assets/developer-logo.png",
+    "titleMarquee": "Rahadyan Rizqy Personal Website"
+  },
+  "nav": {
+    "logoPrompt": "~/",
+    "logoName": "rahadyan",
+    "logoLabel": "Rahadyan Rizqy – home",
+    "links": [
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Skills",
+        "href": "#skills"
+      },
+      {
+        "label": "Projects",
+        "href": "#projects"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "whoami",
+    "titleHighlight": "Backend & DevOps",
+    "titleRest": "Engineer",
+    "typedPhrases": [
+      "building scalable backend systems",
+      "automating cloud infrastructure",
+      "crafting deployment pipelines",
+      "tinkering in a self-hosted homelab"
+    ],
+    "description": "Passionate about building scalable backend systems, cloud infrastructure, and automating deployment pipelines. Experienced in PHP, Python, JavaScript, Go, and Cloud platforms.",
+    "primaryButton": {
+      "label": "View Projects",
+      "href": "#projects"
+    },
+    "secondaryButton": {
+      "label": "Get In Touch",
+      "href": "#contact"
+    },
+    "socials": [
+      {
+        "title": "GitHub",
+        "ariaLabel": "GitHub profile",
+        "url": "https://github.com/RahadyanRizqy",
+        "icon": "fab fa-github"
+      },
+      {
+        "title": "LinkedIn",
+        "ariaLabel": "LinkedIn profile",
+        "url": "https://www.linkedin.com/in/rahadyanrizqy/",
+        "icon": "fab fa-linkedin-in"
+      },
+      {
+        "title": "Email",
+        "ariaLabel": "Send email",
+        "url": "mailto:work@rahadyan.qzz.io",
+        "icon": "fas fa-envelope"
+      }
+    ],
+    "avatar": {
+      "src": "assets/rahadyanrizqy-profile-pic.png",
+      "alt": "Portrait of Rahadyan Rizqy Addhoyfurrakhman"
+    },
+    "floatingBadges": [
+      "assets/icons/golang-logo.svg",
+      "assets/icons/docker-logo.svg",
+      "assets/icons/python-logo.svg",
+      "assets/icons/cloudflare-logo.svg"
+    ],
+    "name": "Rahadyan Rizqy Addhoyfurrakhman",
+    "roleTag": "Backend · DevOps · Cloud"
+  },
+  "about": {
+    "eyebrow": "01 // whoami",
+    "title": "About Me",
+    "paragraphs": [
+      "I'm an enthusiastic Backend, DevOps, and Cloud explorer with a passion for building scalable systems and automating infrastructure. As an IT enthusiast and hobbyist, I'm naturally curious and always exploring new tools, stacks, and ideas in the DevOps world. I even run my own server with Proxmox just for fun.",
+      "Learning something new and experimenting with tech is what keeps me excited. Beyond DevOps, I also enjoy reverse engineering, web scraping, and web automation, tinkering under the hood and finding creative ways to solve problems. I see myself as a lifelong learner, always looking for opportunities to improve, grow, and sharpen my skills through hands-on projects."
+    ],
+    "interests": [
+      {
+        "icon": "fas fa-server",
+        "label": "Homelab & Self-hosting"
+      },
+      {
+        "icon": "fas fa-code-branch",
+        "label": "Reverse Engineering"
+      },
+      {
+        "icon": "fas fa-robot",
+        "label": "Web Scraping & Automation"
+      },
+      {
+        "icon": "fas fa-seedling",
+        "label": "Lifelong Learning"
+      }
+    ],
+    "stats": [
+      {
+        "value": 3,
+        "suffix": "+",
+        "label": "Years Experience"
+      },
+      {
+        "value": 10,
+        "suffix": "+",
+        "label": "Projects Completed"
+      },
+      {
+        "value": 3,
+        "suffix": "",
+        "label": "Main Cloud Platforms"
+      }
+    ],
+    "terminal": {
+      "title": "~/current-focus",
+      "command": "cat focus.txt",
+      "lines": [
+        "-> scalable backend systems",
+        "-> cloud & self-hosted infrastructure",
+        "-> web scraping & automation"
+      ]
+    }
+  },
+  "skills": {
+    "eyebrow": "02 // stack",
+    "title": "Tech Stack",
+    "subtitle": "Tools and technologies I use to build, ship, and self-host things.",
+    "searchPlaceholder": "Search tech...",
+    "emptyText": "No technologies match your search.",
+    "categories": [
+      {
+        "id": "languages",
+        "label": "Languages"
+      },
+      {
+        "id": "web",
+        "label": "Web & Backend"
+      },
+      {
+        "id": "cloud",
+        "label": "Cloud & DevOps"
+      },
+      {
+        "id": "infra",
+        "label": "Infra & Monitoring"
+      },
+      {
+        "id": "tools",
+        "label": "Data & Tools"
+      }
+    ],
+    "items": [
+      {
+        "name": "PHP",
+        "category": "languages",
+        "url": "https://www.php.net/",
+        "icon": "assets/icons/php-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Laravel",
+        "category": "web",
+        "url": "https://laravel.com/",
+        "icon": "assets/icons/laravel-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "HTMX",
+        "category": "web",
+        "url": "https://htmx.org/",
+        "icon": "assets/icons/htmx-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "JavaScript",
+        "category": "languages",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+        "icon": "assets/icons/javascript-logo.svg",
+        "ariaLabel": "",
+        "keywords": "JavaScript JS"
+      },
+      {
+        "name": "Node.js",
+        "category": "web",
+        "url": "https://nodejs.org/",
+        "icon": "assets/icons/nodejs-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Node.js NodeJS"
+      },
+      {
+        "name": "npm",
+        "category": "web",
+        "url": "https://www.npmjs.com/",
+        "icon": "assets/icons/npm-logo.svg",
+        "ariaLabel": "",
+        "keywords": "npm NPM"
+      },
+      {
+        "name": "ExpressJS",
+        "category": "web",
+        "url": "https://expressjs.com/",
+        "icon": "assets/icons/expressjs-logo.svg",
+        "ariaLabel": "",
+        "keywords": "ExpressJS Express"
+      },
+      {
+        "name": "Discord",
+        "category": "tools",
+        "url": "https://discord.com/",
+        "icon": "assets/icons/discord-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "discord.js",
+        "category": "web",
+        "url": "https://discord.js.org/",
+        "icon": "assets/icons/discordjs-logo.svg",
+        "ariaLabel": "",
+        "keywords": "discord.js Discord.js"
+      },
+      {
+        "name": "Discord Bot",
+        "category": "tools",
+        "url": "https://discord.com/developers/docs/intro",
+        "icon": "assets/icons/discordbot-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Playwright",
+        "category": "tools",
+        "url": "https://playwright.dev/",
+        "icon": "assets/icons/playwright-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Python",
+        "category": "languages",
+        "url": "https://www.python.org/",
+        "icon": "assets/icons/python-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "FastAPI",
+        "category": "web",
+        "url": "https://fastapi.tiangolo.com/",
+        "icon": "assets/icons/fastapi-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Python Telegram Bot",
+        "category": "web",
+        "url": "https://python-telegram-bot.org/",
+        "icon": "assets/icons/python-telegram-bot-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Go",
+        "category": "languages",
+        "url": "https://go.dev/",
+        "icon": "assets/icons/golang-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Go Golang"
+      },
+      {
+        "name": "Rust",
+        "category": "languages",
+        "url": "https://www.rust-lang.org/",
+        "icon": "assets/icons/rust-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Shell Script",
+        "category": "languages",
+        "url": "https://www.gnu.org/software/bash/",
+        "icon": "assets/icons/shellscript-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Shell Script Bash"
+      },
+      {
+        "name": "AWS",
+        "category": "cloud",
+        "url": "https://aws.amazon.com/",
+        "icon": "assets/icons/aws-logo.svg",
+        "ariaLabel": "",
+        "keywords": "AWS Amazon Web Services"
+      },
+      {
+        "name": "Google Cloud",
+        "category": "cloud",
+        "url": "https://cloud.google.com/",
+        "icon": "assets/icons/gcp-logo.svg",
+        "ariaLabel": "Google Cloud Platform",
+        "keywords": "Google Cloud Platform GCP"
+      },
+      {
+        "name": "Azure",
+        "category": "cloud",
+        "url": "https://azure.microsoft.com/",
+        "icon": "assets/icons/azure-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Azure Microsoft"
+      },
+      {
+        "name": "Terraform",
+        "category": "cloud",
+        "url": "https://www.terraform.io/",
+        "icon": "assets/icons/terraform-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Cloudflare",
+        "category": "cloud",
+        "url": "https://www.cloudflare.com/",
+        "icon": "assets/icons/cloudflare-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Cloudflare Workers",
+        "category": "cloud",
+        "url": "https://workers.cloudflare.com/",
+        "icon": "assets/icons/cloudflare-worker-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Cloudflare Workers Worker"
+      },
+      {
+        "name": "Netlify",
+        "category": "cloud",
+        "url": "https://www.netlify.com/",
+        "icon": "assets/icons/netlify-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Vercel",
+        "category": "cloud",
+        "url": "https://vercel.com/",
+        "icon": "assets/icons/vercel-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Nginx",
+        "category": "infra",
+        "url": "https://www.nginx.com/",
+        "icon": "assets/icons/nginx-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "HAProxy",
+        "category": "infra",
+        "url": "https://www.haproxy.org/",
+        "icon": "assets/icons/haproxy-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Windows Server",
+        "category": "infra",
+        "url": "https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2025",
+        "icon": "assets/icons/windows-server-logo-thumb.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Linux",
+        "category": "infra",
+        "url": "https://www.linux.org/",
+        "icon": "assets/icons/linux-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Proxmox VE",
+        "category": "infra",
+        "url": "https://www.proxmox.com/",
+        "icon": "assets/icons/proxmox-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Docker",
+        "category": "cloud",
+        "url": "https://www.docker.com/",
+        "icon": "assets/icons/docker-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Kubernetes",
+        "category": "cloud",
+        "url": "https://kubernetes.io/",
+        "icon": "assets/icons/kubernetes-logo.svg",
+        "ariaLabel": "",
+        "keywords": "Kubernetes K8s"
+      },
+      {
+        "name": "Ansible",
+        "category": "cloud",
+        "url": "https://www.ansible.com/",
+        "icon": "assets/icons/ansible-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Grafana",
+        "category": "infra",
+        "url": "https://grafana.com/",
+        "icon": "assets/icons/grafana-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Prometheus",
+        "category": "infra",
+        "url": "https://prometheus.io/",
+        "icon": "assets/icons/prometheus-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "MySQL",
+        "category": "tools",
+        "url": "https://www.mysql.com/",
+        "icon": "assets/icons/mysql-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "PostgreSQL",
+        "category": "tools",
+        "url": "https://www.postgresql.org/",
+        "icon": "assets/icons/postgresql-logo.svg",
+        "ariaLabel": "",
+        "keywords": "PostgreSQL Postgres"
+      },
+      {
+        "name": "SQLite",
+        "category": "tools",
+        "url": "https://www.sqlite.org/",
+        "icon": "assets/icons/sqlite-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Firebase",
+        "category": "tools",
+        "url": "https://firebase.google.com/",
+        "icon": "assets/icons/firebase-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "PlanetScale",
+        "category": "tools",
+        "url": "https://planetscale.com/",
+        "icon": "assets/icons/planetscale-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "JSON",
+        "category": "tools",
+        "url": "https://www.json.org/",
+        "icon": "assets/icons/json-logo-thumb.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Redis",
+        "category": "tools",
+        "url": "https://redis.io/",
+        "icon": "assets/icons/redis-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "Postman",
+        "category": "tools",
+        "url": "https://www.postman.com/",
+        "icon": "assets/icons/postman-logo.svg",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "GitHub",
+        "category": "tools",
+        "url": "https://github.com/",
+        "icon": "assets/icons/github-logo.svg",
+        "ariaLabel": "",
+        "keywords": "GitHub Git"
+      },
+      {
+        "name": "n8n",
+        "category": "tools",
+        "url": "https://n8n.io/",
+        "icon": "assets/icons/n8n-logo.png",
+        "ariaLabel": "",
+        "keywords": ""
+      },
+      {
+        "name": "MikroTik",
+        "category": "infra",
+        "url": "https://mikrotik.com/",
+        "icon": "assets/icons/mikrotik-logo.jpg",
+        "ariaLabel": "",
+        "keywords": "MikroTik Mikrotik"
+      },
+      {
+        "name": "OpenWrt",
+        "category": "infra",
+        "url": "https://openwrt.org/",
+        "icon": "assets/icons/openwrt-logo.png",
+        "ariaLabel": "",
+        "keywords": "OpenWrt OpenWRT"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "03 // projects",
+    "title": "Featured Projects",
+    "subtitle": "Here are some of my recent projects from GitHub",
+    "emptyText": "No projects in this category yet.",
+    "categories": [
+      {
+        "id": "web",
+        "label": "Web"
+      },
+      {
+        "id": "backend",
+        "label": "Backend & API"
+      },
+      {
+        "id": "devops",
+        "label": "DevOps & Cloud"
+      },
+      {
+        "id": "automation",
+        "label": "Automation"
+      },
+      {
+        "id": "desktop",
+        "label": "Desktop & Game"
+      }
+    ],
+    "items": [
+      {
+        "title": "ZipUnzip",
+        "category": "automation",
+        "description": "A simple shell script to compress and extract `.gz` archives on Linux.",
+        "image": {
+          "src": "assets/projects/zipunzip.png",
+          "alt": "ZipUnzip screenshot",
+          "width": 900,
+          "height": 600
+        },
+        "placeholderIcon": "",
+        "tech": [
+          "Shell Script",
+          "Linux"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/ZipUnzip",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "MetaScrapi",
+        "category": "automation",
+        "description": "Download content from Meta platforms, Instagram, Threads, and Facebook, powered by Playwright.",
+        "image": {
+          "src": "assets/projects/metascrapi.png",
+          "alt": "MetaScrapi screenshot",
+          "width": 796,
+          "height": 496
+        },
+        "placeholderIcon": "",
+        "tech": [
+          "JavaScript",
+          "Node.js",
+          "Playwright"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/MetaScrapi",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "Agroinvity",
+        "category": "web",
+        "description": "An agriculture-themed Laravel web application built as part of the ADPL-PPL academic project.",
+        "image": {
+          "src": "",
+          "alt": "",
+          "width": 0,
+          "height": 0
+        },
+        "placeholderIcon": "fas fa-seedling",
+        "tech": [
+          "PHP",
+          "Laravel",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/Agroinvity",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "UNEFF 2023",
+        "category": "web",
+        "description": "Event website built with Laravel, featuring news and sponsor pages, with a Dockerized deployment setup.",
+        "image": {
+          "src": "",
+          "alt": "",
+          "width": 0,
+          "height": 0
+        },
+        "placeholderIcon": "fas fa-calendar-check",
+        "tech": [
+          "PHP",
+          "Laravel",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/UNEFF2023",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "Shawty URL",
+        "category": "backend",
+        "description": "A simple URL shortener that you can deploy on Cloudflare Workers.",
+        "image": {
+          "src": "assets/projects/shawty-url.png",
+          "alt": "Shawty URL screenshot",
+          "width": 1200,
+          "height": 800
+        },
+        "placeholderIcon": "",
+        "tech": [
+          "JavaScript",
+          "HTML",
+          "CSS",
+          "Cloudflare Workers"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/ShawtyURL",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "DynaLB-GO-HAPROXY",
+        "category": "devops",
+        "description": "Dynamic load balancing experiment in Go, integrating HAProxy, the Proxmox VE API, and Grafana k6 for benchmarking.",
+        "image": {
+          "src": "",
+          "alt": "",
+          "width": 0,
+          "height": 0
+        },
+        "placeholderIcon": "fas fa-network-wired",
+        "tech": [
+          "Go",
+          "HAProxy",
+          "Proxmox VE API",
+          "Grafana k6"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/RALB-Go-HAProxy",
+            "icon": "fab fa-github"
+          }
+        ]
+      },
+      {
+        "title": "Website Portfolio",
+        "category": "web",
+        "description": "My personal portfolio, the site you're looking at, built with vanilla HTML, CSS, and JavaScript.",
+        "image": {
+          "src": "assets/projects/website-portfolio-thumb.jpg",
+          "alt": "Website Portfolio screenshot",
+          "width": 900,
+          "height": 455
+        },
+        "placeholderIcon": "",
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "links": [
+          {
+            "label": "GitHub",
+            "url": "https://github.com/RahadyanRizqy/WebsitePortfolio",
+            "icon": "fab fa-github"
+          },
+          {
+            "label": "Live Demo",
+            "url": "https://rahadyan.qzz.io",
+            "icon": "fas fa-external-link-alt"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "04 // contact",
+    "title": "Get In Touch",
+    "subtitle": "Let's discuss your next project or collaboration opportunity",
+    "email": "work@rahadyan.qzz.io",
+    "links": [
+      {
+        "title": "LinkedIn",
+        "display": "linkedin.com/in/rahadyanrizqy",
+        "url": "https://www.linkedin.com/in/rahadyanrizqy/",
+        "icon": "fab fa-linkedin-in"
+      },
+      {
+        "title": "GitHub",
+        "display": "github.com/RahadyanRizqy",
+        "url": "https://github.com/RahadyanRizqy",
+        "icon": "fab fa-github"
+      }
+    ],
+    "cta": {
+      "title": "Have an idea or an opportunity?",
+      "text": "My inbox is always open, whether it's about backend systems, infrastructure, or just a good tech conversation.",
+      "buttonLabel": "Say Hello",
+      "buttonHref": "mailto:work@rahadyan.qzz.io"
+    }
+  },
+  "footer": {
+    "owner": "Rahadyan Rizqy",
+    "hostedText": "Hosted with",
+    "hostedLabel": "Cloudflare Pages",
+    "hostedUrl": "https://pages.cloudflare.com/",
+    "subtext": "Built with vanilla HTML, CSS & JavaScript"
+  }
+}
